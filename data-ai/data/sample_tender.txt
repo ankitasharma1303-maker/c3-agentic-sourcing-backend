@@ -1,0 +1,1 @@
+Project: Glass Bottle RFP\nCategory: Packaging\nRegion: Germany\nCurrency: EUR\nDeadline: 2027-02-15\nItem: 330ml glass bottle\nItem: 500ml glass bottle\n

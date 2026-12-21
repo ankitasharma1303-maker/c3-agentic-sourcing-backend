@@ -1,0 +1,31 @@
+{
+  "column_mapping": [
+    {
+      "source": "Vendor",
+      "expected": "supplier_name"
+    },
+    {
+      "source": "Material Code",
+      "expected": "item_id"
+    },
+    {
+      "source": "Unit Cost",
+      "expected": "unit_price"
+    },
+    {
+      "source": "Qty Offered",
+      "expected": "offered_quantity"
+    },
+    {
+      "source": "Curr",
+      "expected": "currency"
+    }
+  ],
+  "supplier_matching": [
+    {
+      "input": "Acme Packaging GmbH",
+      "expected": "ACME Packaging GmbH"
+    }
+  ],
+  "note": "Illustrative examples only; expand and expert-label before claiming production accuracy."
+}
