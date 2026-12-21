@@ -99,11 +99,3 @@ This is a focused backend MVP. It does not include live Azure OpenAI, Entra ID, 
 pytest -q
 ```
 
-## Suggested interview walkthrough (5–7 minutes)
-
-1. Start with the business problem and explain why the calculation core is deterministic.
-2. Open `docs/architecture.md` and walk through ingestion → validation → normalized bids → scenario engine → approval artifact.
-3. Run the sample case and explain FX conversion and partial bid allocation.
-4. Open `app/engine.py` and explain the quantity/cap constraints.
-5. Show API docs at `/docs` and run tests.
-6. Close with hard cases and production gaps in `docs/decisions.md`.
