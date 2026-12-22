@@ -1,7 +1,23 @@
-Project: Glass Bottle RFP
+Tender: Glass Bottle RFP 2027
 Category: Packaging
-Region: Germany
+Annual spend: 2,400,000
+Expected suppliers: 12
+Item count: 2
 Currency: EUR
-Deadline: 2027-02-15
+Contract duration: 24 months
+Summary: Sourcing of 330ml and 500ml glass bottles for the European beverage lines.
+Notes: Recycled glass content is preferred.
+RFP issue date: 2027-01-10
+Question deadline: 2027-01-24
+Proposal deadline: 2027-02-15
+Award date: 2027-03-15
+Contract start date: 2027-04-01
+Regions: Europe
+Countries: Germany, France, Poland
+Market coverage: Central and Western Europe
+Strategic inputs: Reduce supplier count, increase recycled content
+Customisation: Custom embossing on 500ml bottle
+Bid sheet defaults: Prices in EUR per 1,000 units, delivered
+Supplier scope: Approved glass manufacturers with ISO 14001
 Item: 330ml glass bottle
 Item: 500ml glass bottle

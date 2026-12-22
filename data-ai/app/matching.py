@@ -35,3 +35,25 @@ def match_supplier(input_name, registry, minimum_confidence=.95, minimum_margin=
             "review_status": ReviewStatus.auto_accepted if auto else ReviewStatus.needs_review,
             "reasons": reasons,
             "alternatives": [{"name": n, "confidence": round(s, 4)} for n, s in ranked[:3]]}
+
+
+def reconcile_suppliers(names, roster, minimum_confidence=.95, minimum_margin=.05):
+    """Match every supplier name in a file (e.g. the award file) against the bid-sheet roster.
+    matched = safe to auto-link; needs_review = candidate exists but a person must confirm;
+    unmatched = no plausible candidate, manual resolution. Two different names linking to the
+    same roster supplier are reported so a person can check for duplicates."""
+    out = {"matched": [], "needs_review": [], "unmatched": [], "shared_roster_targets": {}}
+    links = {}
+    for name in dict.fromkeys(names):
+        r = match_supplier(name, roster, minimum_confidence, minimum_margin)
+        if r["review_status"] == ReviewStatus.auto_accepted:
+            out["matched"].append(r)
+            links.setdefault(r["candidate"], []).append(name)
+        elif r["candidate"] is None:
+            out["unmatched"].append(r)
+        else:
+            out["needs_review"].append(r)
+    out["shared_roster_targets"] = {k: v for k, v in links.items() if len(v) > 1}
+    out["summary"] = {"total": len(dict.fromkeys(names)), "matched": len(out["matched"]),
+                      "needs_review": len(out["needs_review"]), "unmatched": len(out["unmatched"])}
+    return out

@@ -1,0 +1,33 @@
+{
+  "metadata.tender_name": "Glass Bottle RFP 2027",
+  "metadata.category": "Packaging",
+  "metadata.annual_spend": 2400000.0,
+  "metadata.expected_supplier_count": 12,
+  "metadata.item_count": 2,
+  "metadata.currency": "EUR",
+  "metadata.contract_duration": "24 months",
+  "metadata.summary": "Sourcing of 330ml and 500ml glass bottles for the European beverage lines.",
+  "metadata.notes": "Recycled glass content is preferred.",
+  "timeline.rfp_issue_date": "2027-01-10",
+  "timeline.question_deadline": "2027-01-24",
+  "timeline.proposal_deadline": "2027-02-15",
+  "timeline.award_date": "2027-03-15",
+  "timeline.contract_start_date": "2027-04-01",
+  "geography.regions": [
+    "Europe"
+  ],
+  "geography.countries": [
+    "Germany",
+    "France",
+    "Poland"
+  ],
+  "geography.market_coverage_notes": "Central and Western Europe",
+  "configuration.strategic_inputs": "Reduce supplier count, increase recycled content",
+  "configuration.customisation": "Custom embossing on 500ml bottle",
+  "configuration.bid_sheet_defaults": "Prices in EUR per 1,000 units, delivered",
+  "configuration.supplier_scope": "Approved glass manufacturers with ISO 14001",
+  "requested_items": [
+    "330ml glass bottle",
+    "500ml glass bottle"
+  ]
+}

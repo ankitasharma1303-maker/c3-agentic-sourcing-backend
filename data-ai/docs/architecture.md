@@ -22,3 +22,6 @@ Invalid JSON is rejected by schema validation; allow one bounded repair retry, t
 
 ## Evaluation
 Use expert-labelled tenders and supplier workbooks. Split by document/template/supplier to reduce leakage. Measure field-level exact match, precision, recall, F1, date/numeric normalization, column mapping accuracy, supplier match precision/recall, false-merge rate, abstention rate, reviewer correction rate, latency and cost. The small sample data here is illustrative, not a production benchmark.
+
+## Where this is in the code
+Tender draft/approval: `app/workflow.py`. Retry, repair and manual-entry fallback around the model: `app/llm_client.py`. Schema and validation rules: `app/models.py`, `app/extraction.py`. The wrapper is tested with a scripted model; a real Azure OpenAI client only needs to implement `StructuredLLM.complete()`.

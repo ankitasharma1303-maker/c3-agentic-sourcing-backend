@@ -21,6 +21,50 @@
       "expected": "currency"
     }
   ],
+  "requirements_mapping": [
+    {
+      "source": "Material Code",
+      "expected": "item_id"
+    },
+    {
+      "source": "Description",
+      "expected": "item_description"
+    },
+    {
+      "source": "Specification",
+      "expected": "specification"
+    },
+    {
+      "source": "UoM",
+      "expected": "unit"
+    },
+    {
+      "source": "Requested Quantity",
+      "expected": "requested_quantity"
+    },
+    {
+      "source": "Baseline Price",
+      "expected": "baseline_price"
+    }
+  ],
+  "award_mapping": [
+    {
+      "source": "Item ID",
+      "expected": "item_id"
+    },
+    {
+      "source": "Vendor",
+      "expected": "supplier_name"
+    },
+    {
+      "source": "Allocated Qty",
+      "expected": "quantity"
+    },
+    {
+      "source": "Unit Price",
+      "expected": "price"
+    }
+  ],
   "supplier_matching": [
     {
       "input": "Acme Packaging GmbH",
